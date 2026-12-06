@@ -128,10 +128,10 @@
    {
     "name": "v247",
     "build": {
-     "label": "V247 / Release",
+     "label": "ARTEX21547 / Release",
      "gradleTask": ":app:assembleRelease",
      "product": "V247",
-     "packageName": "com.vhsi.ibpctvhs",
+     "packageName": "com.artex21547.probe",
      "googleServicesPath": "app/src/global/v247/google-services.json"
     },
     "resourceMappings": {
