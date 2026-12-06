@@ -20,7 +20,7 @@
      "label": "ARTEX21547 / Release",
      "gradleTask": ":app:assembleRelease",
      "product": "V247",
-     "packageName": "com.aetrthbdfbd",
+     "packageName": "com.artex21547.probe",
      "googleServicesPath": "app/src/global/v247/google-services.json"
     }
    }
