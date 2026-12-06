@@ -25,5 +25,38 @@
     }
    }
   ]
+ },
+ "ios": {
+  "defaults": {
+   "projectDirectory": ".",
+   "runtime": true,
+   "buildVariables": [
+    "appName",
+    "packageName",
+    "versionName",
+    "versionCode"
+   ],
+   "buildVariablesRequired": true,
+   "network": {
+    "appHost": true,
+    "webViewUrl": true
+   },
+   "theme": {
+    "primaryColor": true
+   }
+  },
+  "variants": [
+   {
+    "name": "V247",
+    "build": {
+     "label": "ARTEX21547 / Release",
+     "scheme": "BitVision",
+     "configuration": "Release",
+     "projectFile": "BitVision.xcworkspace",
+     "appTarget": "BitVision",
+     "product": "V247"
+    }
+   }
+  ]
  }
 }
